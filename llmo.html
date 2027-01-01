@@ -403,7 +403,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .db-links{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:920px;margin:0 auto}
 #tp-svc .db-links a{display:block;padding:20px 24px;border:1px solid rgba(217,191,122,.22);border-radius:4px;background:rgba(255,255,255,.03);color:#f1ece2;font-size:15px;font-weight:700;line-height:1.6;transition:border-color .2s,background .2s}
 #tp-svc .db-links a:hover{border-color:#c9a227;background:rgba(201,162,39,.08)}
-#tp-svc .db-links a span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:#c9a227;margin-bottom:6px}
+#tp-svc .db-links a span:not(.lm-ph){display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:#c9a227;margin-bottom:6px}
 #tp-svc .faq-a-in a,#tp-svc .komon-note a{color:#d9bf7a;text-decoration:underline;text-underline-offset:3px}
 /* ヒーローの右側：AIの回答の図（文字で読める例と、調べる3つの点） */
 #tp-svc .lm-ai{position:relative;border:1px solid rgba(217,191,122,.25);border-radius:6px;padding:20px 22px 20px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.01))}
@@ -472,6 +472,12 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .lm-step-imgs .lm-sheet-win{box-shadow:0 0 0 1px rgba(11,10,9,.9),0 10px 26px rgba(0,0,0,.5)}
 #tp-svc .lm-sheet figcaption{margin-top:10px;font-size:12.5px;font-weight:700;line-height:1.6;color:rgba(241,236,226,.78)}
 #tp-svc .lm-sheets-note{margin-top:26px;text-align:center;font-size:12.5px;line-height:1.8;color:rgba(241,236,226,.5)}
+/* スマホで、見出しの最後の行が1字だけにならないように、意味の切れ目でだけ折り返す */
+#tp-svc .lm-ph{display:inline-block}
+/* 文の最後の行が1〜2字だけにならないようにする（対応しているブラウザだけ） */
+#tp-svc p,#tp-svc li,#tp-svc .lm-step-body,#tp-svc .proc-body{text-wrap:pretty}
+/* よくある質問：2列が縦に積まれたときに、3問目と4問目の間が空かないようにする */
+#tp-svc .faq-cols{row-gap:0}
 #tp-svc .lm-br-sp{display:none}
 /* 見本だけの注記。公開の前に消す */
 #tp-svc .tp-check{display:inline-block;margin-top:14px;padding:5px 10px;border:1px dashed #ff6b6b;border-radius:3px;font-size:12px;font-weight:700;line-height:1.6;color:#ff8f8f;background:rgba(255,107,107,.08)}
@@ -494,6 +500,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .db-hd{margin-bottom:36px}
 }
 @media (max-width:600px){
+/* 契約条件の表：スマホで見出しのセルが「最低契／約期間」のように途中で折れないようにする */
+#tp-svc .terms th{white-space:nowrap;width:1%;padding-left:12px;padding-right:12px}
 #tp-svc .lm-br-sp{display:inline}
 #tp-svc .lm-step-imgs{grid-template-columns:repeat(2,1fr);gap:14px}
 #tp-svc .lm-step-body{font-size:14.5px}
@@ -623,18 +631,18 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <div class="db-cards db-cards--2">
       <div class="db-card">
         <div class="db-card-no">POINT 01</div>
-        <h3 class="db-card-title">「やらない」判断も、ご提案します</h3>
+        <h3 class="db-card-title"><span class="lm-ph">「やらない」判断も、</span><span class="lm-ph">ご提案します</span></h3>
         <p class="db-card-body">業種や商圏によっては、LLMOに予算をかけても見合わないことがあります。調べたうえで、SEOやMEO（Googleマップの対策）を先にした方がよい場合は、そうお伝えします。</p>
         <p class="tp-check">確認待ち：「やらない判断も提案する」を強みとして載せてよいか</p>
       </div>
       <div class="db-card">
         <div class="db-card-no">POINT 02</div>
-        <h3 class="db-card-title">SEOとLLMOを、1つの設計で</h3>
+        <h3 class="db-card-title"><span class="lm-ph">SEOとLLMOを、</span><span class="lm-ph">1つの設計で</span></h3>
         <p class="db-card-body">検索に登録されないページは、Googleの「AIによる概要」にも出ません。SEOの土台とLLMOを別々に進めず、同じキーワードとページの設計の中で考えます。</p>
       </div>
       <div class="db-card">
         <div class="db-card-no">POINT 03</div>
-        <h3 class="db-card-title">感覚ではなく、記録で判断する</h3>
+        <h3 class="db-card-title"><span class="lm-ph">感覚ではなく、</span><span class="lm-ph">記録で判断する</span></h3>
         <p class="db-card-body">AIの回答は、聞くたびに変わります。質問・AI・回数を決めて記録し、1回の回答に一喜一憂せず、積み上げた記録で良し悪しを判断します。</p>
       </div>
       <div class="db-card">
@@ -703,7 +711,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
     <div class="lm-step">
       <div class="lm-step-no"><span>STEP</span><b>03</b></div>
-      <h3 class="lm-step-title">AIが選ぶ基準と、<br class="lm-br-pc">選ばれる理由の整理</h3>
+      <h3 class="lm-step-title"><span class="lm-ph">AIが選ぶ基準と、</span><span class="lm-ph">選ばれる理由の整理</span></h3>
       <div class="lm-step-main">
         <p class="lm-step-body">集めた回答から、AIがその分野で会社や商品を選ぶときの基準を読み取り、御社が選ばれる理由と、その根拠になる事実を整理します。</p>
         <div class="lm-step-out"><span>まとめるもの</span><span class="chip">AIが選ぶ基準</span><span class="chip">選ばれる理由と根拠</span></div>
@@ -712,7 +720,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
     <div class="lm-step">
       <div class="lm-step-no"><span>STEP</span><b>04</b></div>
-      <h3 class="lm-step-title">施策の設計と、<br class="lm-br-pc">実行の伴走</h3>
+      <h3 class="lm-step-title"><span class="lm-ph">施策の設計と、</span><span class="lm-ph">実行の伴走</span></h3>
       <div class="lm-step-main">
         <p class="lm-step-body">直す場所と順番を、優先度をつけた一覧にまとめます。書き足す文章の案と、制作会社の方に渡せる要件を用意し、実行まで伴走します。施策は、次の3つから選びます。</p>
         <ul class="lm-step-list">
@@ -926,9 +934,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
     <ul class="db-links">
       <li><a href="https://www.thirdplace-63.fun/tenshoku-seo-ai/"><span>求人・転職サイト × AI検索</span>求人・転職サイトのSEOとAI検索</a></li>
-      <li><a href="https://www.thirdplace-63.fun/fudosan-seo/"><span>不動産サイト × LLMO</span>不動産サイトSEOの手順｜LLMOとの相性</a></li>
-      <li><a href="https://www.thirdplace-63.fun/primary-information/"><span>一次情報</span>一次情報とオリジナルコンテンツ作成までのプロセス</a></li>
-      <li><a href="https://www.thirdplace-63.fun/creative-seo/"><span>クリエイティブ × SEO</span>AI時代のクリエイティブの力とSEOコンサルタントの介在価値</a></li>
+      <li><a href="https://www.thirdplace-63.fun/fudosan-seo/"><span>不動産サイト × LLMO</span><span class="lm-ph">不動産サイトSEOの手順｜</span><span class="lm-ph">LLMOとの相性</span></a></li>
+      <li><a href="https://www.thirdplace-63.fun/primary-information/"><span>一次情報</span><span class="lm-ph">一次情報と</span><span class="lm-ph">オリジナルコンテンツ</span><span class="lm-ph">作成までのプロセス</span></a></li>
+      <li><a href="https://www.thirdplace-63.fun/creative-seo/"><span>クリエイティブ × SEO</span><span class="lm-ph">AI時代のクリエイティブの力と</span><span class="lm-ph">SEOコンサルタントの介在価値</span></a></li>
     </ul>
   </div>
 </section>
