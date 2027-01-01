@@ -112,6 +112,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc{scroll-behavior: smooth;}
 #tp-svc{font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif; background: rgb(255, 255, 255); color: rgb(26, 26, 26); line-height: 1.7; -webkit-font-smoothing: antialiased;}
 #tp-svc a{color: inherit; text-decoration: none;}
+#tp-svc img{max-width: 100%; display: block;}
 #tp-svc{--black: #080808; --dark: #111; --dark2: #1a1a1a; --dark3: #252525; --dark4: #2e2e2e; --gold: #c9a227; --gold2: #e2b93b; --gold-pale: rgba(201,162,39,.12); --red: #e04040; --white: #fff; --off: #f6f5f1; --gray: #888; --lgray: #ddd; --border: #2e2e2e; --border-lt: #e4e4e4; --r: 4px; --ease: cubic-bezier(.25,.46,.45,.94); --container: 1100px;}
 #tp-svc .wrap{max-width: var(--container); margin: 0px auto; padding: 0px 24px;}
 #tp-svc .sec{padding: 100px 0px;}
@@ -142,7 +143,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc #services{padding: 100px 0px;}
 #tp-svc .svc-hd{margin-bottom: 60px;}
 #tp-svc .svc-item{display: grid; grid-template-columns: 72px 1fr; gap: 32px; padding: 40px 0px; border-bottom: 1px solid var(--border-lt);}
-#tp-svc .svc-item:last-child{border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor;}
 #tp-svc .svc-num{font-size: 13px; font-weight: 900; color: var(--gold); letter-spacing: 0.04em; padding-top: 4px;}
 #tp-svc .svc-content-title{font-size: 20px; font-weight: 900; margin-bottom: 10px;}
 #tp-svc .svc-body{font-size: 14px; color: rgb(85, 85, 85); line-height: 1.9; max-width: 680px;}
@@ -285,6 +285,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .rs-lines,#tp-svc .rs-tape div{display: none; animation: auto ease 0s 1 normal none running none !important;}
 }
 #tp-svc .pain-card{padding-bottom: 30px;}
+#tp-svc .case-caps{display: flex; flex-direction: column; gap: 12px; margin: 16px 0px 14px;}
+#tp-svc .case-cap{margin: 0px; background: rgb(255, 255, 255); border: 1px solid var(--border-lt); border-radius: var(--r); padding: 6px;}
+#tp-svc .case-cap img{display: block; width: 100%; height: auto; border-radius: 2px;}
+#tp-svc .case-cap figcaption{font-size: 11.5px; line-height: 1.6; color: rgb(85, 85, 85); padding: 7px 4px 2px;}
+#tp-svc .case-cap figcaption strong{color: var(--gold); font-weight: 800;}
 #tp-svc .hero-kicker{display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); margin-bottom: 22px; line-height: 1.6;}
 #tp-svc .hero-kicker::before{content: ""; display: block; width: 24px; height: 1px; background: var(--gold); flex-shrink: 0;}
 #tp-svc .hero-h1{font-size: clamp(34px, 5.2vw, 64px); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 18px;}
@@ -346,6 +351,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .terms th{background: rgba(217, 191, 122, 0.08) !important;}
 #tp-svc .terms td,#tp-svc .terms th{border-color: rgba(217, 191, 122, 0.18) !important;}
 #tp-svc .plan-desc{border-color: rgba(217, 191, 122, 0.18) !important;}
+#tp-svc .case-card img{filter: grayscale(1) sepia(0.45) brightness(0.78) contrast(1.12);}
 #tp-svc .pain-card{background: rgb(20, 18, 15); border: 1px solid rgba(217, 191, 122, 0.28); border-radius: 2px;}
 #tp-svc .pain-card-hd{background: linear-gradient(rgb(29, 24, 16), rgb(16, 14, 11)); color: var(--champ); font-family: "Shippori Mincho B1",var(--serif); font-weight: 800; font-size: 18px; border-bottom: 1px solid rgba(217, 191, 122, 0.5);}
 #tp-svc .pain-card-hd span{color: rgba(241, 236, 226, 0.55);}
@@ -365,6 +371,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .cta-h2{font-size: 24px !important;}
 #tp-svc .label{letter-spacing: 0.2em !important;}
 }
+#tp-svc .case-cap{background: rgb(244, 239, 228) !important; border-color: rgba(217, 191, 122, 0.35) !important;}
+#tp-svc .case-cap figcaption{color: rgb(58, 51, 40) !important;}
+#tp-svc .case-card .case-cap img{filter: none !important;}
 #tp-svc section{scroll-margin-top: 90px;}
 #tp-svc summary.faq-q{list-style: none;}
 #tp-svc summary.faq-q::-webkit-details-marker{display: none;}
@@ -386,6 +395,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .tp-inner:not(.hero-ready) #hero .hero-h1 .ln > span{animation: 0.01s linear 10s 1 normal forwards running tpShowLine;}
 }
 @keyframes tpShowLine {    100% { transform: none; } }
+#tp-svc #cases img[src*="tp-svc-4."]{aspect-ratio: 1407 / 878;}
+#tp-svc #cases img[src*="tp-svc-5."]{aspect-ratio: 1488 / 324;}
+#tp-svc #cases img[src*="tp-svc-6."]{aspect-ratio: 1224 / 559;}
 @media (min-width: 768px){
 #tp-svc #hero .hero-left{animation: 0.8s ease-out 0s 1 normal both running tpHeroIn;}
 #tp-svc #hero .hero-h1 .ln > span,#tp-svc .tp-inner:not(.hero-ready) #hero .hero-h1 .ln > span{animation: 2.2s cubic-bezier(0.16, 1, 0.3, 1) 0.3s 1 normal both running tpLineUp; transition: none !important;}
@@ -416,36 +428,70 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .db-links a:hover{border-color:#c9a227;background:rgba(201,162,39,.08)}
 #tp-svc .db-links a span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:#c9a227;margin-bottom:6px}
 #tp-svc .faq-a-in a,#tp-svc .komon-note a{color:#d9bf7a;text-decoration:underline;text-underline-offset:3px}
-/* ヒーローの右側：キーワードの掛け合わせの図 */
-#tp-svc .db-mx{position:relative;border:1px solid rgba(217,191,122,.25);border-radius:6px;padding:26px 26px 22px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.01))}
-#tp-svc .db-mx-cap{font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#c9a227;margin-bottom:16px}
-#tp-svc .db-mx-axis{padding-left:26px;margin-bottom:8px;font-size:11px;letter-spacing:.14em;color:rgba(241,236,226,.5);text-align:center}
-#tp-svc .db-mx-body{display:flex;align-items:stretch;gap:10px}
-#tp-svc .db-mx-side{writing-mode:vertical-rl;font-size:11px;letter-spacing:.14em;color:rgba(241,236,226,.5);text-align:center}
-#tp-svc .db-mx-grid{flex:1;display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
-#tp-svc .db-mx-grid i,#tp-svc .db-mx-legend i{display:block;aspect-ratio:1/1;border:1px solid rgba(241,236,226,.16);border-radius:3px}
-#tp-svc .db-mx-grid i.on,#tp-svc .db-mx-legend i.on{border-color:#d9bf7a;background:linear-gradient(135deg,#f3dc9b,#c9a227);box-shadow:0 0 14px rgba(201,162,39,.35)}
-#tp-svc .db-mx-legend{display:flex;gap:18px;justify-content:center;margin-top:18px;font-size:11px;color:rgba(241,236,226,.6)}
-#tp-svc .db-mx-legend span{display:flex;align-items:center;gap:7px}
-#tp-svc .db-mx-legend i{width:11px}
-#tp-svc #hero .hero-h1{font-size:clamp(30px,4.3vw,58px)}
-#tp-svc #hero .hero-in{grid-template-columns:1fr 340px;gap:48px}
-#tp-svc .db-mx-legend span{white-space:nowrap}
+#tp-svc #hero .hero-h1{font-size:clamp(30px,4.1vw,52px)}
+#tp-svc #hero .hero-copy{font-size:clamp(18px,1.7vw,24px)}
+#tp-svc #hero .hero-kicker span span{display:inline-block}
+/* ヒーローの右側：サイトの構造のツリー図（求人サイトの例） */
+#tp-svc #hero .hero-in{grid-template-columns:minmax(0,1fr) 420px;gap:44px}
+#tp-svc .db-tree{position:relative;border:1px solid rgba(217,191,122,.25);border-radius:6px;padding:22px 22px 18px;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.01))}
+#tp-svc .db-tree-cap{display:flex;justify-content:space-between;align-items:baseline;font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:#c9a227;margin-bottom:12px}
+#tp-svc .db-tree-cap span{font-size:11.5px;font-weight:500;letter-spacing:.08em;color:rgba(241,236,226,.6)}
+#tp-svc .db-tree ul{list-style:none;margin:0;padding:0}
+#tp-svc .db-tree .db-tree-root{margin-left:18px}
+#tp-svc .db-tree ul ul{margin-left:16px}
+#tp-svc .db-tree li{position:relative;padding-left:18px}
+#tp-svc .db-tree li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1px solid rgba(217,191,122,.45)}
+#tp-svc .db-tree li::after{content:"";position:absolute;left:0;top:20px;width:13px;border-top:1px solid rgba(217,191,122,.45)}
+#tp-svc .db-tree li:last-child::before{bottom:auto;height:20px}
+#tp-svc .db-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 0}
+#tp-svc .db-nd{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;min-height:32px;padding:6px 11px;border:1px solid rgba(217,191,122,.6);border-radius:3px;background:rgba(201,162,39,.13);font-size:12.5px;font-weight:700;line-height:1.5;color:#f1ece2}
+#tp-svc .db-nd small{font-size:10.5px;font-weight:500;color:rgba(241,236,226,.62)}
+#tp-svc .db-nd--top{background:#f1ece2;border-color:#f1ece2;color:#15120f}
+#tp-svc .db-tree .off>.db-row .db-nd{border-style:dashed;border-color:rgba(241,236,226,.3);background:none;font-weight:500;color:rgba(241,236,226,.55)}
+#tp-svc .db-st{flex:none;font-style:normal;font-size:10px;font-weight:700;letter-spacing:.04em;line-height:1.4;padding:3px 9px;border:1px solid transparent;border-radius:100px;background:linear-gradient(135deg,#f3dc9b,#c9a227);color:#15120f;white-space:nowrap}
+#tp-svc .db-tree .off>.db-row .db-st{background:none;border:1px dashed rgba(241,236,226,.38);color:rgba(241,236,226,.6)}
+#tp-svc .db-tree-note{margin-top:12px;padding-top:12px;border-top:1px solid rgba(217,191,122,.18);font-size:12px;line-height:1.8;color:rgba(241,236,226,.72)}
+/* 記事の資料・図（白い地の画像を、生成り色の枠に入れる） */
+#tp-svc .db-fig{margin:0;background:#f4efe4;border:1px solid rgba(217,191,122,.35);border-radius:4px;padding:6px}
+#tp-svc .db-fig a{display:block}
+#tp-svc .db-fig img{display:block;width:100%;height:auto;border-radius:2px;background:#fff}
+#tp-svc .db-fig figcaption{font-size:11.5px;line-height:1.6;color:#3a3328;padding:7px 4px 2px}
+#tp-svc .db-fig--wide{max-width:760px;margin:0 auto 44px}
+#tp-svc .db-fig--crop img{aspect-ratio:3/2;object-fit:cover;object-position:top}
+#tp-svc #cases .cases-g{align-items:start}
+#tp-svc .db-fig--target{margin:44px auto 0}
+#tp-svc .svc-item.db-step{grid-template-columns:72px minmax(0,1fr) 440px;align-items:start}
+#tp-svc .db-more{margin-top:28px}
+#tp-svc .case-card .case-cap img{height:auto}
 #tp-svc .cta-h2 em{display:inline-block;white-space:nowrap}
 /* 見本だけの注記。公開の前に消す */
 #tp-svc .tp-check{display:inline-block;margin-top:14px;padding:5px 10px;border:1px dashed #ff6b6b;border-radius:3px;font-size:12px;font-weight:700;line-height:1.6;color:#ff8f8f;background:rgba(255,107,107,.08)}
 @media (max-width:1024px){
+#tp-svc .svc-item.db-step{grid-template-columns:72px minmax(0,1fr)}
+#tp-svc .db-step .db-fig{grid-column:2;max-width:560px;margin-top:4px}
+#tp-svc .db-tree{max-width:460px;margin:0 auto;width:100%}
+#tp-svc #hero .hero-in{grid-template-columns:1fr}
 #tp-svc .db-proc{grid-template-columns:repeat(2,1fr)}
 #tp-svc .db-proc::before{display:none}
 }
 @media (max-width:900px){
 #tp-svc .db-cards--3,#tp-svc .db-cards--2,#tp-svc #cases .cases-g,#tp-svc .db-links{grid-template-columns:1fr}
 #tp-svc #hero .hero-in{grid-template-columns:1fr}
-#tp-svc .db-mx{max-width:420px;margin:0 auto;width:100%}
 #tp-svc .db-br{display:none}
 #tp-svc .db-hd{margin-bottom:36px}
 }
 @media (max-width:600px){
+#tp-svc .db-step .db-fig{grid-column:1/-1}
+#tp-svc .db-tree{padding:18px 16px 16px}
+#tp-svc .db-tree .db-tree-root{margin-left:14px}
+#tp-svc .db-tree ul ul{margin-left:10px}
+#tp-svc .db-tree li{padding-left:15px}
+#tp-svc .db-tree li::after{width:11px}
+#tp-svc .db-nd{padding:6px 8px;font-size:11.5px;gap:0 6px}
+#tp-svc .db-nd small{font-size:10px}
+#tp-svc .db-st{padding:3px 7px}
+#tp-svc .db-fig--wide{margin-bottom:32px}
+#tp-svc .db-fig--target{margin-top:32px}
 #tp-svc .db-proc{grid-template-columns:1fr}
 #tp-svc .db-card{padding:24px 20px}
 }
@@ -456,7 +502,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   <div class="hero-overlay"></div>
   <div class="hero-in">
     <div class="hero-left">
-      <h1 class="hero-kicker">EC・求人・不動産ポータルのための データベース型サイトのSEOコンサルティング</h1>
+      <h1 class="hero-kicker"><span><span>EC・求人・不動産ポータルのための</span> <span>データベース型サイトのSEOコンサルティング</span></span></h1>
       <p class="hero-h1" data-lined="1"><span class="ln"><span>ページの数ではなく、</span></span><span class="ln"><span><em>設計で勝つ。</em></span></span></p>
       <p class="hero-copy">どのページを検索に出し、どれを出さないか。</p>
       <p class="hero-sub">キーワードの掛け合わせから、ディレクトリ・内部リンク・インデックスまで。業界歴15年のSEOコンサルタントが、設計から伴走します。初回相談は無料です。</p>
@@ -465,20 +511,25 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         <a href="#plans" class="btn btn--ghost">料金プランを見る</a>
       </div>
     </div>
-    <div class="db-mx" aria-hidden="true">
-      <p class="db-mx-cap">Keyword Matrix</p>
-      <div class="db-mx-axis"><span>エリア・条件</span></div>
-      <div class="db-mx-body">
-        <span class="db-mx-side">カテゴリ</span>
-        <div class="db-mx-grid">
-          <i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i>
-          <i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i>
-          <i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i>
-          <i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i>
-          <i></i><i></i><i class="on"></i><i></i><i></i><i></i>
-        </div>
-      </div>
-      <p class="db-mx-legend"><span><i class="on"></i>検索に出すページ</span><span><i></i>出さないページ</span></p>
+    <div class="db-tree">
+      <p class="db-tree-cap">Site Structure<span>求人サイトの例</span></p>
+      <div class="db-row"><span class="db-nd db-nd--top">トップ</span></div>
+      <ul class="db-tree-root">
+        <li class="on"><div class="db-row"><span class="db-nd">職種の一覧<small>エンジニアの求人</small></span><em class="db-st">検索に出す</em></div>
+          <ul>
+            <li class="on"><div class="db-row"><span class="db-nd">職種 × エリア<small>エンジニア × 東京</small></span><em class="db-st">検索に出す</em></div>
+              <ul>
+                <li class="on"><div class="db-row"><span class="db-nd">求人の詳細ページ</span><em class="db-st">検索に出す</em></div></li>
+                <li class="off"><div class="db-row"><span class="db-nd">並べ替え・絞り込みのURL</span><em class="db-st">出さない</em></div></li>
+              </ul>
+            </li>
+            <li class="off"><div class="db-row"><span class="db-nd">求人が0件の掛け合わせ</span><em class="db-st">出さない</em></div></li>
+          </ul>
+        </li>
+        <li class="on"><div class="db-row"><span class="db-nd">エリアの一覧<small>東京の求人</small></span><em class="db-st">検索に出す</em></div></li>
+        <li class="on"><div class="db-row"><span class="db-nd">条件の一覧<small>リモート可の求人</small></span><em class="db-st">検索に出す</em></div></li>
+      </ul>
+      <p class="db-tree-note">どの階層の、どの掛け合わせを検索に出すか。<br>ここを、先に決めます。</p>
     </div>
   </div>
 </section>
@@ -492,7 +543,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <div class="pain-cards">
       <div class="pain-card">
         <div class="pain-card-hd"><span>01</span>ページは増えるのに<br>流入が増えない</div>
-        <ul><li>一覧と詳細のページは増え続けているのに、自然検索の流入が伸びない</li><li>掲載数を増やしても、順位が変わらない</li></ul>
+        <ul><li>一覧と詳細のページは増え続けているのに、自然検索の流入が伸びない</li><li>掲載数を増やしても、順位が変わらない</li><li>狙った一覧ページではなく、別のページが検索結果に出る</li></ul>
       </div>
       <div class="pain-card">
         <div class="pain-card-hd"><span>02</span>検索に載らない<br>ページが多い</div>
@@ -527,11 +578,12 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
       <h2 class="h2 h2--wh">原因は、ページの数ではなく、<br class="db-br"><em>設計</em>にあります。</h2>
       <p class="lead lead--wh">データベース型サイトは、データの掛け合わせでページを自動で作れます。そのぶん、検索に出す価値のないページも、同じ速さで増えていきます。</p>
     </div>
+    <figure class="db-fig db-fig--wide"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2026/06/03_seo-issues-page-grid.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/06/03_seo-issues-page-grid-1024x576.png" alt="ページが大量に増えたサイトで起きやすいSEOの課題" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>ページが増えるほど起きやすい課題：クロールの浪費・重複・未インデックス・狙ったページとのズレ・CVRの低下</figcaption></figure>
     <div class="db-cards db-cards--3">
       <div class="db-card">
         <div class="db-card-no">CAUSE 01</div>
         <h3 class="db-card-title">評価が分散する</h3>
-        <p class="db-card-body">似たページが多く、Googleが、どのページを検索結果に出せばよいかを決められません。</p>
+        <p class="db-card-body">似たページが多いと、評価が分かれ、検索に出したいページとは別のページが検索結果に出ることがあります。</p>
       </div>
       <div class="db-card">
         <div class="db-card-no">CAUSE 02</div>
@@ -553,72 +605,82 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <div class="svc-hd">
       <span class="label">Service Contents</span>
       <h2 class="h2">データベース型サイトSEOの支援内容</h2>
-      <p class="lead">設計から効果検証まで、8つの工程で進めます。サイトの状況に合わせて、必要な工程から始められます。</p>
+      <p class="lead">設計から効果検証まで、8つの工程で進めます。サイトの状況に合わせて、必要な工程から始められます。<br class="db-br">工程ごとの図と表は、記事で公開している資料です。押すと大きく表示します。</p>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>01</div>
       <div>
         <h3 class="svc-content-title">事業理解・競合調査</h3>
         <p class="svc-body">利益の出る商材・エリア・カテゴリを伺い、競合がどのキーワードの掛け合わせで上位を取っているかを、表にして可視化します。</p>
         <div class="svc-chips"><span class="chip">競合の順位の可視化</span><span class="chip">商流・利益率のヒアリング</span></div>
       </div>
+      <figure class="db-fig db-fig--crop"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E9%A0%86%E4%BD%8D%EF%BC%91.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E9%A0%86%E4%BD%8D%EF%BC%91.png" alt="キーワードごとの順位を競合と比べた表" width="943" height="878" loading="lazy" decoding="async"></a><figcaption>キーワードごとの順位を、競合と色で比べた表の上の部分（買取サイトの例。明るい色ほど上位）</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>02</div>
       <div>
         <h3 class="svc-content-title">キーワード設計</h3>
         <p class="svc-body">「職種×エリア×条件」「ブランド×モデル名×買取」のような掛け合わせを整理し、大手が取りきれていない組み合わせを探します。</p>
         <div class="svc-chips"><span class="chip">掛け合わせの一覧</span><span class="chip">優先順位づけ</span></div>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E8%A6%81%E7%B4%A0.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E8%A6%81%E7%B4%A0.png" alt="カテゴリごとのキーワードと検索数の表" width="1722" height="734" loading="lazy" decoding="async"></a><figcaption>カテゴリごとに、キーワードと検索数を整理した表（買取サイトの例）</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>03</div>
       <div>
         <h3 class="svc-content-title">ディレクトリ構造の設計</h3>
-        <p class="svc-body">検索のされ方に合わせて、カテゴリ・一覧・詳細の階層とURLを設計します。</p>
+        <p class="svc-body">検索のされ方に合わせて、カテゴリ・一覧・詳細の階層とURLを設計します。後から変えると転送の手間が大きくなるため、最初に決めます。</p>
         <div class="svc-chips"><span class="chip">階層の設計</span><span class="chip">URLの設計</span></div>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2023/01/%E3%83%AA%E3%83%A9%E3%82%A4%E3%83%88%E7%94%A8%E3%80%80%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E5%9B%B3%E8%A7%A3-2.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2023/01/%E3%83%AA%E3%83%A9%E3%82%A4%E3%83%88%E7%94%A8%E3%80%80%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E5%9B%B3%E8%A7%A3-2.png" alt="大型の求人サイトのディレクトリ構造の図" width="1100" height="410" loading="lazy" decoding="async"></a><figcaption>大型の求人サイトのディレクトリ構造</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>04</div>
       <div>
         <h3 class="svc-content-title">ページの型（テンプレート）の設計</h3>
-        <p class="svc-body">一覧・詳細ページごとに、title・description・見出しと、口コミや実績などの独自の情報の入れ方を決めます。</p>
-        <div class="svc-chips"><span class="chip">title・descriptionの型</span><span class="chip">一覧ページの中身</span><span class="chip">詳細ページの中身</span></div>
+        <p class="svc-body">一覧・詳細ページごとに、title・description・見出しと、口コミや実績などの独自の情報の入れ方を決めます。求人の構造化データ（JobPosting）などの実装の方針と、JavaScriptに頼った表示の見直しも、エンジニアの方に渡せる要件にまとめます。</p>
+        <div class="svc-chips"><span class="chip">title・descriptionの型</span><span class="chip">一覧・詳細ページの中身</span><span class="chip">構造化データ</span><span class="chip">レンダリング</span></div>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E7%95%AA%E5%8F%B7.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E7%95%AA%E5%8F%B7.png" alt="descriptionのテンプレートの例" width="533" height="327" loading="lazy" decoding="async"></a><figcaption>ページの種類ごとに用意する、descriptionの型（買取サイトの例）</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>05</div>
       <div>
-        <h3 class="svc-content-title">内部リンクの設計</h3>
-        <p class="svc-body">パンくず、関連する一覧へのリンク、ページ送りを整え、評価を大事なページへ集めます。</p>
-        <div class="svc-chips"><span class="chip">パンくず</span><span class="chip">関連リンク</span><span class="chip">ページ送り</span></div>
+        <h3 class="svc-content-title">内部リンク・サイトマップの設計</h3>
+        <p class="svc-body">パンくず、関連する一覧へのリンク、ページ送り、XMLサイトマップを整え、クローラーが大事なページへたどり着けるようにします。</p>
+        <div class="svc-chips"><span class="chip">パンくず</span><span class="chip">関連リンク</span><span class="chip">ページ送り</span><span class="chip">XMLサイトマップ</span></div>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2026/08/02_pagination-design.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/08/02_pagination-design-1024x576.png" alt="一覧ページのページ送りの誤った例と正しい例" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>一覧ページのページ送りの、誤った例と正しい例</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>06</div>
       <div>
-        <h3 class="svc-content-title">インデックスの設計</h3>
-        <p class="svc-body">検索に出すページと出さないページを分け、canonical・noindex・XMLサイトマップと、クロールの効率を整えます。</p>
-        <div class="svc-chips"><span class="chip">canonical</span><span class="chip">noindex</span><span class="chip">XMLサイトマップ</span><span class="chip">クロールの効率</span></div>
+        <h3 class="svc-content-title">インデックス・canonicalの設計</h3>
+        <p class="svc-body">検索に出すページと出さないページを分け、canonical・noindexと、絞り込みのURLの扱いを決めて、クロールの無駄を減らします。</p>
+        <div class="svc-chips"><span class="chip">canonical</span><span class="chip">noindex</span><span class="chip">絞り込みのURL</span><span class="chip">クロールの効率</span></div>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2026/08/01_facet-navigation.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/08/01_facet-navigation-1024x576.png" alt="絞り込み検索で増えるURLとその制御の図" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>絞り込み検索で増えるURLと、その制御</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>07</div>
       <div>
-        <h3 class="svc-content-title">構造化データ・表示のしかた</h3>
-        <p class="svc-body">求人の構造化データ（JobPosting）などの実装の方針と、JavaScriptに頼った表示の見直しを、エンジニアの方に渡せる要件にまとめます。</p>
-        <div class="svc-chips"><span class="chip">構造化データ</span><span class="chip">レンダリング</span><span class="chip">モバイル対応</span></div>
+        <h3 class="svc-content-title">コンテンツの追加・記事の展開</h3>
+        <p class="svc-body">一覧・詳細ページの中身を厚くし、あわせて、まだ商品やサービスを探していない人に届く記事を展開します。大手のモールやポータルにはない専門性を出します。</p>
+        <div class="svc-chips"><span class="chip">ページの中身の追加</span><span class="chip">口コミ・レビュー</span><span class="chip">記事</span></div>
+        <p class="tp-check">確認待ち：7つ目の工程を、記事のSTEP 7（コンテンツ追加・ブログ記事展開）に合わせた。前の見本の「構造化データ・表示のしかた」は4つ目に入れた</p>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2026/08/05_ugc-management.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/08/05_ugc-management-1024x576.png" alt="口コミ・レビューで詳細ページの独自性を作る図" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>口コミ・レビューで、詳細ページごとの独自性を作る</figcaption></figure>
     </div>
-    <div class="svc-item">
+    <div class="svc-item db-step">
       <div class="svc-num">STEP<br>08</div>
       <div>
-        <h3 class="svc-content-title">効果検証・横展開</h3>
-        <p class="svc-body">順位と流入をカテゴリ単位で追い、伸びた型をほかのカテゴリへ広げます。AIによる概要での表示も、あわせて確かめます。</p>
+        <h3 class="svc-content-title">効果検証・改善</h3>
+        <p class="svc-body">順位と流入を、キーワード1つずつではなくカテゴリ単位で追い、課題のある階層を見つけます。伸びた型は、ほかのカテゴリへ広げます。AIによる概要での表示も、あわせて確かめます。</p>
         <div class="svc-chips"><span class="chip">カテゴリ単位の検証</span><span class="chip">AIによる概要の確認</span></div>
       </div>
+      <figure class="db-fig"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E6%AF%8E%E3%81%AE%E9%A0%86%E4%BD%8D.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2022/10/%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%E6%AF%8E%E3%81%AE%E9%A0%86%E4%BD%8D.png" alt="キーワードをカテゴリ単位にまとめたグラフ" width="781" height="241" loading="lazy" decoding="async"></a><figcaption>キーワードをカテゴリ単位にまとめて追う（求人サイトの例）</figcaption></figure>
     </div>
+    <p class="komon-note db-more">各工程の考え方と手順は、記事「<a href="https://www.thirdplace-63.fun/ec-data-seo/">データベース型サイトSEOの作り方と事例</a>」で詳しく解説しています。</p>
   </div>
 </section>
 
@@ -660,20 +722,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <div class="cases-hd">
       <span class="label">Success Cases</span>
       <h2 class="h2">支援の事例</h2>
-      <p class="lead">求人サイトとECサイトでの、ご支援の成果の一部をご紹介します。</p>
+      <p class="lead">求人サイトとECサイトの支援で得られた、成果の一部をご紹介します。</p>
       <p class="tp-check">確認待ち：ECの3件を、データベース型サイトの事例として載せてよいか</p>
+      <p class="tp-check">確認待ち：順位の推移の画像は、記事では「低品質ページをnoindexにして順位が回復した事例」の図。アパレルECと同じサイトの話なら、その経緯を説明に足してよいか</p>
     </div>
     <div class="cases-g">
-      <div class="case-card">
-        <div class="case-body">
-          <div class="case-ind">求人サイト / IT業界専門</div>
-          <h3 class="case-title">掛け合わせのキーワードで、オーガニック検索が半年で約2倍</h3>
-          <div class="case-metrics">
-            <div class="case-metric"><div class="case-metric-num">約2×</div><div class="case-metric-label">オーガニック検索（半年）</div></div>
-          </div>
-          <p class="case-text">大手が取れていない「職種×エリア×条件」など、複数のキーワードを掛け合わせた対策を実施。サイト名は非公開です。</p>
-        </div>
-      </div>
       <div class="case-card">
         <div class="case-body">
           <div class="case-ind">アパレルEC</div>
@@ -682,7 +735,30 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             <div class="case-metric"><div class="case-metric-num">5×</div><div class="case-metric-label">自然検索流入（4ヵ月）</div></div>
             <div class="case-metric"><div class="case-metric-num">700万</div><div class="case-metric-label">月間平均PV</div></div>
           </div>
+          <div class="case-caps"><figure class="case-cap"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/11/tp-svc-4.png" alt="主要KWの検索順位の推移" width="1407" height="878" loading="lazy" decoding="async"><figcaption>主要KWの検索順位の推移：<strong>2021年3月の29位から、12月に1位</strong>（Google・Yahoo!）</figcaption></figure><figure class="case-cap"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/11/tp-svc-5.png" alt="Search Consoleのクリック数と表示回数の推移" width="1488" height="324" loading="lazy" decoding="async"><figcaption>Search Consoleのクリック数（青）・表示回数（紫）の推移</figcaption></figure></div>
           <p class="case-text">キーワードの可視化から、ディレクトリ・内部リンク・メタ要素まで設計。大手モールとの差別化として、潜在層向けのコンテンツを強化しました。</p>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-body">
+          <div class="case-ind">美容系EC</div>
+          <h3 class="case-title">VOL90,500のKWで1位。自然検索からの流入は約7倍</h3>
+          <div class="case-metrics">
+            <div class="case-metric"><div class="case-metric-num">約7×</div><div class="case-metric-label">自然検索からの流入</div></div>
+            <div class="case-metric"><div class="case-metric-num">10万超</div><div class="case-metric-label">1日あたりのPV</div></div>
+          </div>
+          <div class="case-caps"><figure class="case-cap"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/11/tp-svc-6.png" alt="セッション数とPV数の推移" width="1224" height="559" loading="lazy" decoding="async"><figcaption>1日あたりのPV：<strong>約2万から10万超へ</strong>（Googleアナリティクス）</figcaption></figure></div>
+          <p class="case-text">検索VOL90,500のビッグキーワードで1位を獲得。1日あたりのPVは、約2万から10万超へ増えました。</p>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-body">
+          <div class="case-ind">求人サイト / IT業界専門</div>
+          <h3 class="case-title">掛け合わせのキーワードで、オーガニック検索が半年で約2倍</h3>
+          <div class="case-metrics">
+            <div class="case-metric"><div class="case-metric-num">約2×</div><div class="case-metric-label">オーガニック検索（半年）</div></div>
+          </div>
+          <p class="case-text">大手が取れていない「職種×エリア×条件」など、複数のキーワードを掛け合わせた対策を実施。サイト名は非公開です。</p>
         </div>
       </div>
       <div class="case-card">
@@ -696,19 +772,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
           <p class="case-text">モール型サイトには真っ向勝負せず、専門性で差別化。トレンドのキーワードを先に作り、楽天・Amazonを超える順位を実現しました。</p>
         </div>
       </div>
-      <div class="case-card">
-        <div class="case-body">
-          <div class="case-ind">美容系EC</div>
-          <h3 class="case-title">VOL90,500のKWで1位。自然検索からの流入は約7倍</h3>
-          <div class="case-metrics">
-            <div class="case-metric"><div class="case-metric-num">約7×</div><div class="case-metric-label">自然検索からの流入</div></div>
-            <div class="case-metric"><div class="case-metric-num">10万超</div><div class="case-metric-label">1日あたりのPV</div></div>
-          </div>
-          <p class="case-text">検索VOL90,500のビッグキーワードで1位を獲得。1日あたりのPVは、約2万から10万超へ増えました。</p>
-        </div>
-      </div>
     </div>
-    <p class="komon-note">順位やSearch Consoleの推移の資料は、<a href="https://www.thirdplace-63.fun/service/#cases">SEOコンサルティングのページの成功事例</a>に載せています。</p>
   </div>
 </section>
 
@@ -720,6 +784,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
       <p class="lead">データベースの情報から、一覧と詳細のページを作るサイトが対象です。立ち上げ前の設計からご相談いただけます。</p>
     </div>
     <div class="svc-chips db-target"><span class="chip">ECサイト</span><span class="chip">求人・転職サイト</span><span class="chip">不動産のポータルサイト</span><span class="chip">買取のサイト</span><span class="chip">店舗・施設の検索サイト</span><span class="chip">比較・口コミのサイト</span></div>
+    <figure class="db-fig db-fig--wide db-fig--target"><a href="https://www.thirdplace-63.fun/wp-content/uploads/2026/06/01_database-type-site-overview.png" target="_blank" rel="noopener"><img src="https://www.thirdplace-63.fun/wp-content/uploads/2026/06/01_database-type-site-overview-1024x576.png" alt="データベース型サイトの概要図" width="1024" height="576" loading="lazy" decoding="async"></a><figcaption>データベース型サイト：1つのデータベースから、検索の条件に応じて多くのページを自動で作るサイト</figcaption></figure>
   </div>
 </section>
 
@@ -728,7 +793,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <div class="plans-hd">
       <span class="label">Pricing Plans</span>
       <h2 class="h2">料金プランと契約条件</h2>
-      <p class="lead">データベース型サイトのご支援も、SEOコンサルティングと同じプランです。まずは今の設計の課題を知りたい方は、Spot（サイト診断）からどうぞ。</p>
+      <p class="lead">データベース型サイトの支援も、SEOコンサルティングと同じプランでお受けします。まずは今の設計の課題を知りたい方は、Spot（サイト診断）からどうぞ。</p>
     </div>
     <div class="plans-g">
       <div class="plan-card">
