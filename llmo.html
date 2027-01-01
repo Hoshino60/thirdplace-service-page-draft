@@ -474,6 +474,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 #tp-svc .lm-sheets-note{margin-top:26px;text-align:center;font-size:12.5px;line-height:1.8;color:rgba(241,236,226,.5)}
 /* スマホで、見出しの最後の行が1字だけにならないように、意味の切れ目でだけ折り返す */
 #tp-svc .lm-ph{display:inline-block}
+@media (max-width:374px){#tp-svc .h2.lm-h2-fit{letter-spacing:0}}
 /* 文の最後の行が1〜2字だけにならないようにする（対応しているブラウザだけ） */
 #tp-svc p,#tp-svc li,#tp-svc td,#tp-svc .lm-step-body,#tp-svc .proc-body{text-wrap:pretty}
 /* よくある質問：2列が縦に積まれたときに、3問目と4問目の間が空かないようにする */
@@ -686,7 +687,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   <div class="wrap">
     <div class="svc-hd">
       <span class="label">Process</span>
-      <h2 class="h2">LLMOコンサルティングの<br class="lm-br-sp">支援の流れ</h2>
+      <h2 class="h2 lm-h2-fit"><span class="lm-ph">LLMO</span><span class="lm-ph">コンサルティングの</span><br class="lm-br-sp">支援の流れ</h2>
       <p class="lead">調査・施策・定点観測を、5つの段階で進めます。<br class="lm-br-sp">現状の調査だけのご依頼もできます。</p>
       <p class="tp-check">確認待ち：「現状の調査だけ」を、Spot（1回50,000円〜）で受けてよいか</p>
     </div>
